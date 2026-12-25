@@ -2195,7 +2195,7 @@ initQuiz('iquiz3');
 initQuiz('aquiz1');
 initQuiz('aquiz2');
 initQuiz('aquiz3');
-setFormat((function(){ try{ return localStorage.getItem('nn_lesson_fmt') || 'abc'; }catch(e){ return 'abc'; } })());
+setFormat((function(){ try{ return localStorage.getItem('nn_lesson_fmt') || 'num'; }catch(e){ return 'num'; } })());
 initLessonCheckboxes();
 renderLessonProgress();
 </script>
